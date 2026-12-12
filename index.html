@@ -116,7 +116,7 @@ form button{cursor:pointer;font:inherit}
 .skip:focus{left:16px}
 .note{font-size:.9rem;color:var(--muted);margin:-4px 0 18px}
 .hp{position:absolute;left:-9999px}
-.privacy{max-width:72ch}.privacy h3{font-size:1.2rem;margin:28px 0 8px}.privacy p,.privacy ul{color:var(--muted);margin:0 0 12px}
+.privacy{flex-basis:100%;margin:8px 0 0;padding-top:16px;border-top:1px solid var(--line);font-size:.78rem;line-height:1.55;max-width:none}.privacy p{margin:0 0 6px}.privacy a{color:inherit}
 footer{padding:32px 0 48px;color:var(--muted);font-size:.95rem}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
@@ -135,6 +135,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
  .spec{grid-template-columns:1fr}.spec div{border-left:0;border-top:1px solid var(--line)}.spec div:first-child{border-top:0}
  th,td{display:block;width:auto}th{padding-bottom:0}td{border-top:0;padding-top:4px}
  .posts a{grid-template-columns:1fr}
+ header{position:static}html{scroll-padding-top:0}header .wrap{padding-block:10px;gap:6px}nav ul{gap:4px 16px}nav a{font-size:.9rem}
  section{padding:52px 0}
 }
 @media (prefers-reduced-motion:reduce){.chip{animation:none}html{scroll-behavior:auto}}
@@ -271,28 +272,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
  </div>
 </div></section>
 
-<section id="privacy" lang="en"><div class="wrap privacy">
- <h2>Privacy notice</h2>
- <p>This notice describes the personal data this site actually processes (GDPR, Regulation (EU) 2016/679, art. 13).</p>
- <h3>Data controller</h3>
- <p>Francesco Castagnotto, Fossano (CN), Italy. Contact: <a href="mailto:fcastagnotto@linux.com">fcastagnotto@linux.com</a>.</p>
- <h3>Contact form</h3>
- <p>If you write through the form, the name, email address, subject and message you enter are sent to <a href="https://formspree.io/legal/privacy-policy/">Formspree</a> (Formspree, Inc., USA), which forwards them to my inbox and acts as data processor. They are used only to read and answer your message (legal basis: steps taken at your request, art. 6(1)(b), and legitimate interest in replying, art. 6(1)(f)). They are not shared with anyone else and are kept only as long as needed to handle your message, then deleted from both Formspree and my inbox. You can also skip the form and write to the email address above.</p>
- <h3>Hosting</h3>
- <p>The site is a static page hosted on GitHub Pages (GitHub, Inc., USA). As with any web server, GitHub receives your IP address and browser data to deliver the page and keep it secure; see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
- <h3>Cookies, fonts and trackers</h3>
- <p>This site sets no cookies and uses no analytics, advertising or social-media scripts, so no cookie banner is needed. Fonts and images are served from this site itself; no request is made to Google or other third parties while you browse. External links (LinkedIn, GitHub, the blog, Linktree) are only contacted if you click them, and then their own policies apply.</p>
- <h3>Your rights</h3>
- <p>You can ask for access to, correction or deletion of your data, or object to its processing, by writing to the email address above. You also have the right to complain to the Italian data protection authority (<a href="https://www.garanteprivacy.it">Garante per la protezione dei dati personali</a>).</p>
- <p class="mono" style="color:var(--muted)">Last updated: December 2026</p>
-</div></section>
 </main>
 
 <footer><div class="wrap">
  <span>© <span id="y">2026</span> Francesco Castagnotto</span>
- <span><a href="#privacy">Privacy</a> · fcastagnotto.github.io</span>
+ <span>fcastagnotto.github.io</span>
  <!-- When a partita IVA is opened (forfettario included), add it here, on the home page:
       art. 35 DPR 633/1972. Example: <span>P. IVA 00000000000</span> -->
+ <div class="privacy" id="privacy">
+  <p><strong>Privacy.</strong> Data controller: Francesco Castagnotto, Fossano (CN), Italy, <a href="mailto:fcastagnotto@linux.com">fcastagnotto@linux.com</a>. Messages sent with the contact form (name, email, subject, text) go through <a href="https://formspree.io/legal/privacy-policy/">Formspree</a> (Formspree, Inc., USA, data processor) and are used only to reply, under GDPR art. 6(1)(b) and 6(1)(f). They are not shared and are deleted from Formspree and my inbox once handled. The site is hosted on GitHub Pages (GitHub, Inc., USA), which receives your IP address to serve the page (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>).</p>
+  <p>No cookies, analytics or third-party scripts; fonts and images are served from this site. You can ask for access, correction or deletion of your data at the address above, and complain to the <a href="https://www.garanteprivacy.it">Garante per la protezione dei dati personali</a>.</p>
+ </div>
 </div></footer>
 
 <script>
